@@ -17,11 +17,11 @@ Here are some ideas to get you started:
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [멀티 에이전트가 답일까? 단순함의 가치](https://www.giljae.com/2026/11/blog-post.html)
 - [대부분의 기업에 에이전트가 필요할까?](https://www.giljae.com/2026/10/blog-post.html)
 - [Baalda 소개](https://www.giljae.com/2026/10/baalda.html)
 - [Google AI Edge Foresight](https://www.giljae.com/2026/10/google-ai-edge-foresight.html)
 - [Omarchy Linux](https://www.giljae.com/2026/10/omarchy-linux.html)
-- [하네스 엔지니어링 - 신뢰할 수 있는 AI 에이전트 구축](https://www.giljae.com/2026/09/ai.html)
 <!-- BLOG-POST-LIST:END -->
 
 # Pinned
