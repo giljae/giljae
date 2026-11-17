@@ -17,11 +17,11 @@ Here are some ideas to get you started:
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [기억하는 코끼리, 의심하는 금붕어](https://www.giljae.com/2026/11/blog-post_16.html)
 - [Herdr 데스크탑 앱 출시](https://www.giljae.com/2026/11/herdr.html)
 - [멀티 에이전트가 답일까? 단순함의 가치](https://www.giljae.com/2026/11/blog-post.html)
 - [대부분의 기업에 에이전트가 필요할까?](https://www.giljae.com/2026/10/blog-post.html)
 - [Baalda 소개](https://www.giljae.com/2026/10/baalda.html)
-- [Google AI Edge Foresight](https://www.giljae.com/2026/10/google-ai-edge-foresight.html)
 <!-- BLOG-POST-LIST:END -->
 
 # Pinned
